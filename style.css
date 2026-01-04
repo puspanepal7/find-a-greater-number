@@ -1,0 +1,10 @@
+h1{
+    color:black;
+    text-align: left;
+}
+
+body{
+    align-items: center;
+    background-color: beige;
+    position: fixed;
+}
